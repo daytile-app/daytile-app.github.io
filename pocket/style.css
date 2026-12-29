@@ -22,3 +22,5 @@ a{color:#4F5E48}
 .links a{display:block;padding:14px 2px;color:#2B2A28;text-decoration:none;font-weight:500}
 .links a::after{content:'›';float:right;color:#8A857D}
 h1,p,li{word-break:keep-all;overflow-wrap:anywhere}
+
+.btn{display:inline-block;margin:10px 0 4px;padding:13px 22px;border-radius:14px;background:#2B2A28;color:#fff;text-decoration:none;font-weight:700}
